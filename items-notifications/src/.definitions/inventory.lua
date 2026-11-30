@@ -1,0 +1,12 @@
+---@class InventoryItemFields
+---@field itemId number
+---@field itemGrade number?
+---@field itemName string
+---@field countAll number
+---@field iconPath string?
+---@field gradeIconPath string?
+---@field overIconPath string?
+
+---@class ItemReasonStyle
+---@field sign NotificationSign
+---@field color number[]

@@ -1,0 +1,12 @@
+---@alias EventName
+---| 'settings:changed'
+---| 'settings:reset'
+---| 'notification:added'
+---| 'notification:merged'
+---| 'notification:removed'
+
+---@alias EventSettingsChangedHandler fun(path: SettingsPath, value: any)
+---@alias EventSettingsResetHandler fun()
+---@alias EventNotificationAddedHandler fun(notification: NotificationData)
+---@alias EventNotificationMergedHandler fun(notification: NotificationData)
+---@alias EventNotificationRemovedHandler fun(notification: NotificationData)

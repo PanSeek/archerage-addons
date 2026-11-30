@@ -1,0 +1,3 @@
+---@class FormatGroup
+---@field formats string[]
+---@field chance number
